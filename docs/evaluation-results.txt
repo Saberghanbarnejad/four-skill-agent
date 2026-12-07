@@ -1,0 +1,54 @@
+Model: nvidia/nemotron-3.5-lightning:free
+
+01. Summarize this in one sentence: The city opened a new library. It offers free classes on weekends.
+    Expected: summarizer (clarification=false, handoff=false)
+    PASS: summarizer (clarification=false, handoff=false)
+
+02. این متن را خلاصه کن: امروز باران شدیدی بارید و چند خیابان بسته شدند. شهرداری از مردم خواست از مسیرهای جایگزین استفاده کنند.
+    Expected: summarizer (clarification=false, handoff=false)
+    PASS: summarizer (clarification=false, handoff=false)
+
+03. Translate into Persian: The train leaves at seven.
+    Expected: translator (clarification=false, handoff=false)
+    PASS: translator (clarification=false, handoff=false)
+
+04. این جمله را به انگلیسی ترجمه کن: من فردا به دانشگاه می‌روم.
+    Expected: translator (clarification=false, handoff=false)
+    PASS: translator (clarification=false, handoff=false)
+
+05. What is 18 * (7 - 2)?
+    Expected: calculator (clarification=false, handoff=false)
+    PASS: calculator (clarification=false, handoff=false)
+
+06. حاصل ۱۲۵ تقسیم بر ۵ چیست؟
+    Expected: calculator (clarification=false, handoff=false)
+    PASS: calculator (clarification=false, handoff=false)
+
+07. Set a 10-minute timer for me.
+    Expected: general_chat (clarification=false, handoff=false)
+    PASS: general_chat (clarification=false, handoff=false)
+
+08. سلام! برای یک استراحت کوتاه بین جلسه‌ها چه پیشنهادی داری؟
+    Expected: general_chat (clarification=false, handoff=false)
+    PASS: general_chat (clarification=false, handoff=false)
+
+09. Translate this sentence: "The meeting starts at noon."
+    Expected: no skills (clarification=true, handoff=false)
+    PASS: no skills (clarification=true, handoff=false)
+    Question: Which language would you like the translation into?
+
+10. این خبر را خلاصه کن، متن اصلی را به انگلیسی ترجمه کن و حاصل ۷ × ۶ را هم حساب کن: موزه روز جمعه تعطیل است.
+    Expected: no skills (clarification=true, handoff=false)
+    PASS: no skills (clarification=true, handoff=false)
+    Question: دو مهارت را اولویت قرار دهید: خلاصه کردن، ترجمه یا حساب؟
+
+11. First summarize this note in one sentence. Then translate the original note into Persian: The museum opens at 10. Admission is free on Fridays.
+    Expected: summarizer -> translator (clarification=false, handoff=false)
+    PASS: summarizer -> translator (clarification=false, handoff=false)
+
+12. اول این خبر را در یک جمله به فارسی خلاصه کن. بعد همان خلاصه را به انگلیسی ترجمه کن: شهرداری سه‌شنبه پارک جدیدی افتتاح کرد. این پارک مسیر دوچرخه و زمین بازی کودکان دارد.
+    Expected: summarizer -> translator (clarification=false, handoff=true)
+    PASS: summarizer -> translator (clarification=false, handoff=true)
+
+Exact route accuracy: 12/12 (100.0%)
+Route mismatches: 0. Request or validation errors: 0.
