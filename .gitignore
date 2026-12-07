@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv-win/
+.DS_Store
+/AIEngineerTask.pdf
+/docs/AI_COACHING_PROMPT.md
+/*.rar
+/*.zip
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
